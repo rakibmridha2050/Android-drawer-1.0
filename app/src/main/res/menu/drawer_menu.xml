@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/outline_10mp_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_about"
+        android:icon="@drawable/outline_10mp_24"
+        android:title="About" />
+
+    <item
+        android:id="@+id/nav_setting"
+        android:icon="@drawable/outline_10mp_24"
+        android:title="Setting" />
+
+    <item
+        android:id="@+id/nav_from"
+        android:icon="@drawable/outline_10mp_24"
+        android:title="From" />
+
+
+</menu>
